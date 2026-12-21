@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: bid_ranking_sapi
+version: v1
+mediaType: application/json
+description: Rank eligible bids for each lot. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      lot_id: integer
+      rank_position: string | number
+      updated_at?: datetime
+/bid-ranking:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/bid-ranking/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/bid-ranking/{recordId}/rank:
+  post:
+    description: Request rank workflow action
+    responses:
+      202:
+        description: Action request recorded

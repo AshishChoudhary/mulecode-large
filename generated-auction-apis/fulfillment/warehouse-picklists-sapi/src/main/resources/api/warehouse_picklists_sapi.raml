@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: warehouse_picklists_sapi
+version: v1
+mediaType: application/json
+description: Generate warehouse pick lists. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      lot_id: integer
+      pick_status: string | number
+      updated_at?: datetime
+/warehouse-picklists:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/warehouse-picklists/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/warehouse-picklists/{recordId}/pick:
+  post:
+    description: Request pick workflow action
+    responses:
+      202:
+        description: Action request recorded

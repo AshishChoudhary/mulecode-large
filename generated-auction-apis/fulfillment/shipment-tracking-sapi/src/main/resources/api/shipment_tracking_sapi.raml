@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: shipment_tracking_sapi
+version: v1
+mediaType: application/json
+description: Record carrier tracking milestones. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      shipment_id: integer
+      tracking_status: string | number
+      updated_at?: datetime
+/shipment-tracking:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/shipment-tracking/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/shipment-tracking/{recordId}/track:
+  post:
+    description: Request track workflow action
+    responses:
+      202:
+        description: Action request recorded

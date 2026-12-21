@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: warehouse_inventory_sapi
+version: v1
+mediaType: application/json
+description: Track warehouse inventory availability. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      lot_id: integer
+      available_quantity: string | number
+      updated_at?: datetime
+/warehouse-inventory:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/warehouse-inventory/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/warehouse-inventory/{recordId}/allocate:
+  post:
+    description: Request allocate workflow action
+    responses:
+      202:
+        description: Action request recorded

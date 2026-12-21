@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: bidder_limits_sapi
+version: v1
+mediaType: application/json
+description: Enforce bidder exposure limits. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      bidder_id: integer
+      max_exposure: string | number
+      updated_at?: datetime
+/bidder-limits:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/bidder-limits/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/bidder-limits/{recordId}/check:
+  post:
+    description: Request check workflow action
+    responses:
+      202:
+        description: Action request recorded

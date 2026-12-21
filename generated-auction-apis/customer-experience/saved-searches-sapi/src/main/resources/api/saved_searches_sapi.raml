@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: saved_searches_sapi
+version: v1
+mediaType: application/json
+description: Store bidder search criteria. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      bidder_id: integer
+      search_query: string | number
+      updated_at?: datetime
+/saved-searches:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/saved-searches/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/saved-searches/{recordId}/save:
+  post:
+    description: Request save workflow action
+    responses:
+      202:
+        description: Action request recorded

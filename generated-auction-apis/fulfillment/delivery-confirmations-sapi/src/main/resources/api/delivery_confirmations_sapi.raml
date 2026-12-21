@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: delivery_confirmations_sapi
+version: v1
+mediaType: application/json
+description: Confirm delivery and receipt. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      shipment_id: integer
+      delivered_at: string | number
+      updated_at?: datetime
+/delivery-confirmations:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/delivery-confirmations/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/delivery-confirmations/{recordId}/confirm:
+  post:
+    description: Request confirm workflow action
+    responses:
+      202:
+        description: Action request recorded

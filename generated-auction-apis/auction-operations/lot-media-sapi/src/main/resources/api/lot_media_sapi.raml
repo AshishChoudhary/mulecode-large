@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: lot_media_sapi
+version: v1
+mediaType: application/json
+description: Track auction lot media assets. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      lot_id: integer
+      media_uri: string | number
+      updated_at?: datetime
+/lot-media:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/lot-media/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/lot-media/{recordId}/publish:
+  post:
+    description: Request publish workflow action
+    responses:
+      202:
+        description: Action request recorded

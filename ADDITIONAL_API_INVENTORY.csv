@@ -1,0 +1,211 @@
+domain,resource,method,path,business_function,sql_table,workflow_action
+auction-operations,auction-scheduling,GET,/api/auction-scheduling,Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-scheduling,POST,/api/auction-scheduling,Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-scheduling,GET,/api/auction-scheduling/{recordId},Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-scheduling,PATCH,/api/auction-scheduling/{recordId},Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-scheduling,DELETE,/api/auction-scheduling/{recordId},Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-scheduling,POST,/api/auction-scheduling/{recordId}/schedule,Schedule auction start and close windows,auction_scheduling,schedule
+auction-operations,auction-extensions,GET,/api/auction-extensions,Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-extensions,POST,/api/auction-extensions,Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-extensions,GET,/api/auction-extensions/{recordId},Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-extensions,PATCH,/api/auction-extensions/{recordId},Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-extensions,DELETE,/api/auction-extensions/{recordId},Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-extensions,POST,/api/auction-extensions/{recordId}/extend,Extend auction closing time after late bids,auction_extensions,extend
+auction-operations,auction-cancellation,GET,/api/auction-cancellation,Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-cancellation,POST,/api/auction-cancellation,Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-cancellation,GET,/api/auction-cancellation/{recordId},Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-cancellation,PATCH,/api/auction-cancellation/{recordId},Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-cancellation,DELETE,/api/auction-cancellation/{recordId},Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-cancellation,POST,/api/auction-cancellation/{recordId}/cancel,Cancel auctions with a recorded reason,auction_cancellation,cancel
+auction-operations,auction-eligibility,GET,/api/auction-eligibility,Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-eligibility,POST,/api/auction-eligibility,Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-eligibility,GET,/api/auction-eligibility/{recordId},Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-eligibility,PATCH,/api/auction-eligibility/{recordId},Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-eligibility,DELETE,/api/auction-eligibility/{recordId},Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-eligibility,POST,/api/auction-eligibility/{recordId}/verify,Evaluate auction participation eligibility,auction_eligibility,verify
+auction-operations,auction-winners,GET,/api/auction-winners,Determine provisional winning bids,auction_winners,award
+auction-operations,auction-winners,POST,/api/auction-winners,Determine provisional winning bids,auction_winners,award
+auction-operations,auction-winners,GET,/api/auction-winners/{recordId},Determine provisional winning bids,auction_winners,award
+auction-operations,auction-winners,PATCH,/api/auction-winners/{recordId},Determine provisional winning bids,auction_winners,award
+auction-operations,auction-winners,DELETE,/api/auction-winners/{recordId},Determine provisional winning bids,auction_winners,award
+auction-operations,auction-winners,POST,/api/auction-winners/{recordId}/award,Determine provisional winning bids,auction_winners,award
+auction-operations,lot-reservations,GET,/api/lot-reservations,Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-reservations,POST,/api/lot-reservations,Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-reservations,GET,/api/lot-reservations/{recordId},Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-reservations,PATCH,/api/lot-reservations/{recordId},Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-reservations,DELETE,/api/lot-reservations/{recordId},Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-reservations,POST,/api/lot-reservations/{recordId}/reserve,Reserve auction lots for fulfillment,lot_reservations,reserve
+auction-operations,lot-inspections,GET,/api/lot-inspections,Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-inspections,POST,/api/lot-inspections,Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-inspections,GET,/api/lot-inspections/{recordId},Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-inspections,PATCH,/api/lot-inspections/{recordId},Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-inspections,DELETE,/api/lot-inspections/{recordId},Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-inspections,POST,/api/lot-inspections/{recordId}/inspect,Capture pre-listing lot inspections,lot_inspections,inspect
+auction-operations,lot-media,GET,/api/lot-media,Track auction lot media assets,lot_media,publish
+auction-operations,lot-media,POST,/api/lot-media,Track auction lot media assets,lot_media,publish
+auction-operations,lot-media,GET,/api/lot-media/{recordId},Track auction lot media assets,lot_media,publish
+auction-operations,lot-media,PATCH,/api/lot-media/{recordId},Track auction lot media assets,lot_media,publish
+auction-operations,lot-media,DELETE,/api/lot-media/{recordId},Track auction lot media assets,lot_media,publish
+auction-operations,lot-media,POST,/api/lot-media/{recordId}/publish,Track auction lot media assets,lot_media,publish
+auction-operations,lot-valuation,GET,/api/lot-valuation,Record independent lot valuations,lot_valuation,value
+auction-operations,lot-valuation,POST,/api/lot-valuation,Record independent lot valuations,lot_valuation,value
+auction-operations,lot-valuation,GET,/api/lot-valuation/{recordId},Record independent lot valuations,lot_valuation,value
+auction-operations,lot-valuation,PATCH,/api/lot-valuation/{recordId},Record independent lot valuations,lot_valuation,value
+auction-operations,lot-valuation,DELETE,/api/lot-valuation/{recordId},Record independent lot valuations,lot_valuation,value
+auction-operations,lot-valuation,POST,/api/lot-valuation/{recordId}/value,Record independent lot valuations,lot_valuation,value
+auction-operations,seller-commissions,GET,/api/seller-commissions,Calculate seller commission estimates,seller_commissions,calculate
+auction-operations,seller-commissions,POST,/api/seller-commissions,Calculate seller commission estimates,seller_commissions,calculate
+auction-operations,seller-commissions,GET,/api/seller-commissions/{recordId},Calculate seller commission estimates,seller_commissions,calculate
+auction-operations,seller-commissions,PATCH,/api/seller-commissions/{recordId},Calculate seller commission estimates,seller_commissions,calculate
+auction-operations,seller-commissions,DELETE,/api/seller-commissions/{recordId},Calculate seller commission estimates,seller_commissions,calculate
+auction-operations,seller-commissions,POST,/api/seller-commissions/{recordId}/calculate,Calculate seller commission estimates,seller_commissions,calculate
+bid-intelligence,bid-fraud-flags,GET,/api/bid-fraud-flags,Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-fraud-flags,POST,/api/bid-fraud-flags,Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-fraud-flags,GET,/api/bid-fraud-flags/{recordId},Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-fraud-flags,PATCH,/api/bid-fraud-flags/{recordId},Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-fraud-flags,DELETE,/api/bid-fraud-flags/{recordId},Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-fraud-flags,POST,/api/bid-fraud-flags/{recordId}/flag,Record suspicious bidding patterns,bid_fraud_flags,flag
+bid-intelligence,bid-velocity,GET,/api/bid-velocity,Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bid-velocity,POST,/api/bid-velocity,Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bid-velocity,GET,/api/bid-velocity/{recordId},Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bid-velocity,PATCH,/api/bid-velocity/{recordId},Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bid-velocity,DELETE,/api/bid-velocity/{recordId},Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bid-velocity,POST,/api/bid-velocity/{recordId}/analyze,Measure bid frequency per auction,bid_velocity,analyze
+bid-intelligence,bidder-limits,GET,/api/bidder-limits,Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-limits,POST,/api/bidder-limits,Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-limits,GET,/api/bidder-limits/{recordId},Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-limits,PATCH,/api/bidder-limits/{recordId},Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-limits,DELETE,/api/bidder-limits/{recordId},Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-limits,POST,/api/bidder-limits/{recordId}/check,Enforce bidder exposure limits,bidder_limits,check
+bid-intelligence,bidder-deposits,GET,/api/bidder-deposits,Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-deposits,POST,/api/bidder-deposits,Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-deposits,GET,/api/bidder-deposits/{recordId},Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-deposits,PATCH,/api/bidder-deposits/{recordId},Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-deposits,DELETE,/api/bidder-deposits/{recordId},Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-deposits,POST,/api/bidder-deposits/{recordId}/hold,Track refundable bidder deposits,bidder_deposits,hold
+bid-intelligence,bidder-blocklists,GET,/api/bidder-blocklists,Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bidder-blocklists,POST,/api/bidder-blocklists,Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bidder-blocklists,GET,/api/bidder-blocklists/{recordId},Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bidder-blocklists,PATCH,/api/bidder-blocklists/{recordId},Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bidder-blocklists,DELETE,/api/bidder-blocklists/{recordId},Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bidder-blocklists,POST,/api/bidder-blocklists/{recordId}/block,Manage prohibited bidder accounts,bidder_blocklists,block
+bid-intelligence,bid-counteroffers,GET,/api/bid-counteroffers,Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-counteroffers,POST,/api/bid-counteroffers,Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-counteroffers,GET,/api/bid-counteroffers/{recordId},Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-counteroffers,PATCH,/api/bid-counteroffers/{recordId},Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-counteroffers,DELETE,/api/bid-counteroffers/{recordId},Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-counteroffers,POST,/api/bid-counteroffers/{recordId}/counter,Manage negotiated seller counteroffers,bid_counteroffers,counter
+bid-intelligence,bid-ranking,GET,/api/bid-ranking,Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-ranking,POST,/api/bid-ranking,Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-ranking,GET,/api/bid-ranking/{recordId},Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-ranking,PATCH,/api/bid-ranking/{recordId},Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-ranking,DELETE,/api/bid-ranking/{recordId},Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-ranking,POST,/api/bid-ranking/{recordId}/rank,Rank eligible bids for each lot,bid_ranking,rank
+bid-intelligence,bid-audit,GET,/api/bid-audit,Capture bid decision audit events,bid_audit,audit
+bid-intelligence,bid-audit,POST,/api/bid-audit,Capture bid decision audit events,bid_audit,audit
+bid-intelligence,bid-audit,GET,/api/bid-audit/{recordId},Capture bid decision audit events,bid_audit,audit
+bid-intelligence,bid-audit,PATCH,/api/bid-audit/{recordId},Capture bid decision audit events,bid_audit,audit
+bid-intelligence,bid-audit,DELETE,/api/bid-audit/{recordId},Capture bid decision audit events,bid_audit,audit
+bid-intelligence,bid-audit,POST,/api/bid-audit/{recordId}/audit,Capture bid decision audit events,bid_audit,audit
+fulfillment,shipping-quotes,GET,/api/shipping-quotes,Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipping-quotes,POST,/api/shipping-quotes,Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipping-quotes,GET,/api/shipping-quotes/{recordId},Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipping-quotes,PATCH,/api/shipping-quotes/{recordId},Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipping-quotes,DELETE,/api/shipping-quotes/{recordId},Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipping-quotes,POST,/api/shipping-quotes/{recordId}/quote,Calculate shipment quotes,shipping_quotes,quote
+fulfillment,shipment-tracking,GET,/api/shipment-tracking,Record carrier tracking milestones,shipment_tracking,track
+fulfillment,shipment-tracking,POST,/api/shipment-tracking,Record carrier tracking milestones,shipment_tracking,track
+fulfillment,shipment-tracking,GET,/api/shipment-tracking/{recordId},Record carrier tracking milestones,shipment_tracking,track
+fulfillment,shipment-tracking,PATCH,/api/shipment-tracking/{recordId},Record carrier tracking milestones,shipment_tracking,track
+fulfillment,shipment-tracking,DELETE,/api/shipment-tracking/{recordId},Record carrier tracking milestones,shipment_tracking,track
+fulfillment,shipment-tracking,POST,/api/shipment-tracking/{recordId}/track,Record carrier tracking milestones,shipment_tracking,track
+fulfillment,delivery-confirmations,GET,/api/delivery-confirmations,Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,delivery-confirmations,POST,/api/delivery-confirmations,Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,delivery-confirmations,GET,/api/delivery-confirmations/{recordId},Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,delivery-confirmations,PATCH,/api/delivery-confirmations/{recordId},Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,delivery-confirmations,DELETE,/api/delivery-confirmations/{recordId},Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,delivery-confirmations,POST,/api/delivery-confirmations/{recordId}/confirm,Confirm delivery and receipt,delivery_confirmations,confirm
+fulfillment,returns-authorization,GET,/api/returns-authorization,Authorize return requests,returns_authorization,authorize
+fulfillment,returns-authorization,POST,/api/returns-authorization,Authorize return requests,returns_authorization,authorize
+fulfillment,returns-authorization,GET,/api/returns-authorization/{recordId},Authorize return requests,returns_authorization,authorize
+fulfillment,returns-authorization,PATCH,/api/returns-authorization/{recordId},Authorize return requests,returns_authorization,authorize
+fulfillment,returns-authorization,DELETE,/api/returns-authorization/{recordId},Authorize return requests,returns_authorization,authorize
+fulfillment,returns-authorization,POST,/api/returns-authorization/{recordId}/authorize,Authorize return requests,returns_authorization,authorize
+fulfillment,warehouse-picklists,GET,/api/warehouse-picklists,Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-picklists,POST,/api/warehouse-picklists,Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-picklists,GET,/api/warehouse-picklists/{recordId},Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-picklists,PATCH,/api/warehouse-picklists/{recordId},Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-picklists,DELETE,/api/warehouse-picklists/{recordId},Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-picklists,POST,/api/warehouse-picklists/{recordId}/pick,Generate warehouse pick lists,warehouse_picklists,pick
+fulfillment,warehouse-inventory,GET,/api/warehouse-inventory,Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,warehouse-inventory,POST,/api/warehouse-inventory,Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,warehouse-inventory,GET,/api/warehouse-inventory/{recordId},Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,warehouse-inventory,PATCH,/api/warehouse-inventory/{recordId},Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,warehouse-inventory,DELETE,/api/warehouse-inventory/{recordId},Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,warehouse-inventory,POST,/api/warehouse-inventory/{recordId}/allocate,Track warehouse inventory availability,warehouse_inventory,allocate
+fulfillment,seller-payouts,GET,/api/seller-payouts,Manage seller payout approval,seller_payouts,approve
+fulfillment,seller-payouts,POST,/api/seller-payouts,Manage seller payout approval,seller_payouts,approve
+fulfillment,seller-payouts,GET,/api/seller-payouts/{recordId},Manage seller payout approval,seller_payouts,approve
+fulfillment,seller-payouts,PATCH,/api/seller-payouts/{recordId},Manage seller payout approval,seller_payouts,approve
+fulfillment,seller-payouts,DELETE,/api/seller-payouts/{recordId},Manage seller payout approval,seller_payouts,approve
+fulfillment,seller-payouts,POST,/api/seller-payouts/{recordId}/approve,Manage seller payout approval,seller_payouts,approve
+fulfillment,tax-assessments,GET,/api/tax-assessments,Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,tax-assessments,POST,/api/tax-assessments,Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,tax-assessments,GET,/api/tax-assessments/{recordId},Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,tax-assessments,PATCH,/api/tax-assessments/{recordId},Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,tax-assessments,DELETE,/api/tax-assessments/{recordId},Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,tax-assessments,POST,/api/tax-assessments/{recordId}/assess,Calculate transaction tax assessment,tax_assessments,assess
+fulfillment,payment-reconciliation,GET,/api/payment-reconciliation,Reconcile settled payment transactions,payment_reconciliation,reconcile
+fulfillment,payment-reconciliation,POST,/api/payment-reconciliation,Reconcile settled payment transactions,payment_reconciliation,reconcile
+fulfillment,payment-reconciliation,GET,/api/payment-reconciliation/{recordId},Reconcile settled payment transactions,payment_reconciliation,reconcile
+fulfillment,payment-reconciliation,PATCH,/api/payment-reconciliation/{recordId},Reconcile settled payment transactions,payment_reconciliation,reconcile
+fulfillment,payment-reconciliation,DELETE,/api/payment-reconciliation/{recordId},Reconcile settled payment transactions,payment_reconciliation,reconcile
+fulfillment,payment-reconciliation,POST,/api/payment-reconciliation/{recordId}/reconcile,Reconcile settled payment transactions,payment_reconciliation,reconcile
+customer-experience,saved-searches,GET,/api/saved-searches,Store bidder search criteria,saved_searches,save
+customer-experience,saved-searches,POST,/api/saved-searches,Store bidder search criteria,saved_searches,save
+customer-experience,saved-searches,GET,/api/saved-searches/{recordId},Store bidder search criteria,saved_searches,save
+customer-experience,saved-searches,PATCH,/api/saved-searches/{recordId},Store bidder search criteria,saved_searches,save
+customer-experience,saved-searches,DELETE,/api/saved-searches/{recordId},Store bidder search criteria,saved_searches,save
+customer-experience,saved-searches,POST,/api/saved-searches/{recordId}/save,Store bidder search criteria,saved_searches,save
+customer-experience,recommendations,GET,/api/recommendations,Record auction recommendations,recommendations,recommend
+customer-experience,recommendations,POST,/api/recommendations,Record auction recommendations,recommendations,recommend
+customer-experience,recommendations,GET,/api/recommendations/{recordId},Record auction recommendations,recommendations,recommend
+customer-experience,recommendations,PATCH,/api/recommendations/{recordId},Record auction recommendations,recommendations,recommend
+customer-experience,recommendations,DELETE,/api/recommendations/{recordId},Record auction recommendations,recommendations,recommend
+customer-experience,recommendations,POST,/api/recommendations/{recordId}/recommend,Record auction recommendations,recommendations,recommend
+customer-experience,notification-preferences,GET,/api/notification-preferences,Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,notification-preferences,POST,/api/notification-preferences,Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,notification-preferences,GET,/api/notification-preferences/{recordId},Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,notification-preferences,PATCH,/api/notification-preferences/{recordId},Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,notification-preferences,DELETE,/api/notification-preferences/{recordId},Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,notification-preferences,POST,/api/notification-preferences/{recordId}/subscribe,Manage alert channels and preferences,notification_preferences,subscribe
+customer-experience,support-cases,GET,/api/support-cases,Track customer support cases,support_cases,escalate
+customer-experience,support-cases,POST,/api/support-cases,Track customer support cases,support_cases,escalate
+customer-experience,support-cases,GET,/api/support-cases/{recordId},Track customer support cases,support_cases,escalate
+customer-experience,support-cases,PATCH,/api/support-cases/{recordId},Track customer support cases,support_cases,escalate
+customer-experience,support-cases,DELETE,/api/support-cases/{recordId},Track customer support cases,support_cases,escalate
+customer-experience,support-cases,POST,/api/support-cases/{recordId}/escalate,Track customer support cases,support_cases,escalate
+customer-experience,feedback,GET,/api/feedback,Collect buyer and seller feedback,feedback,review
+customer-experience,feedback,POST,/api/feedback,Collect buyer and seller feedback,feedback,review
+customer-experience,feedback,GET,/api/feedback/{recordId},Collect buyer and seller feedback,feedback,review
+customer-experience,feedback,PATCH,/api/feedback/{recordId},Collect buyer and seller feedback,feedback,review
+customer-experience,feedback,DELETE,/api/feedback/{recordId},Collect buyer and seller feedback,feedback,review
+customer-experience,feedback,POST,/api/feedback/{recordId}/review,Collect buyer and seller feedback,feedback,review
+customer-experience,loyalty-rewards,GET,/api/loyalty-rewards,Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,loyalty-rewards,POST,/api/loyalty-rewards,Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,loyalty-rewards,GET,/api/loyalty-rewards/{recordId},Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,loyalty-rewards,PATCH,/api/loyalty-rewards/{recordId},Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,loyalty-rewards,DELETE,/api/loyalty-rewards/{recordId},Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,loyalty-rewards,POST,/api/loyalty-rewards/{recordId}/redeem,Manage bidder loyalty points,loyalty_rewards,redeem
+customer-experience,auction-analytics,GET,/api/auction-analytics,Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,auction-analytics,POST,/api/auction-analytics,Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,auction-analytics,GET,/api/auction-analytics/{recordId},Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,auction-analytics,PATCH,/api/auction-analytics/{recordId},Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,auction-analytics,DELETE,/api/auction-analytics/{recordId},Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,auction-analytics,POST,/api/auction-analytics/{recordId}/aggregate,Aggregate auction participation metrics,auction_analytics,aggregate
+customer-experience,seller-performance-reports,GET,/api/seller-performance-reports,Publish seller activity summaries,seller_performance_reports,report
+customer-experience,seller-performance-reports,POST,/api/seller-performance-reports,Publish seller activity summaries,seller_performance_reports,report
+customer-experience,seller-performance-reports,GET,/api/seller-performance-reports/{recordId},Publish seller activity summaries,seller_performance_reports,report
+customer-experience,seller-performance-reports,PATCH,/api/seller-performance-reports/{recordId},Publish seller activity summaries,seller_performance_reports,report
+customer-experience,seller-performance-reports,DELETE,/api/seller-performance-reports/{recordId},Publish seller activity summaries,seller_performance_reports,report
+customer-experience,seller-performance-reports,POST,/api/seller-performance-reports/{recordId}/report,Publish seller activity summaries,seller_performance_reports,report

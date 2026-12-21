@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: auction_winners_sapi
+version: v1
+mediaType: application/json
+description: Determine provisional winning bids. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      auction_id: integer
+      winning_bid_id: string | number
+      updated_at?: datetime
+/auction-winners:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/auction-winners/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/auction-winners/{recordId}/award:
+  post:
+    description: Request award workflow action
+    responses:
+      202:
+        description: Action request recorded

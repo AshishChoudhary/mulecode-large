@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: bid_counteroffers_sapi
+version: v1
+mediaType: application/json
+description: Manage negotiated seller counteroffers. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      bid_id: integer
+      counter_amount: string | number
+      updated_at?: datetime
+/bid-counteroffers:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/bid-counteroffers/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/bid-counteroffers/{recordId}/counter:
+  post:
+    description: Request counter workflow action
+    responses:
+      202:
+        description: Action request recorded

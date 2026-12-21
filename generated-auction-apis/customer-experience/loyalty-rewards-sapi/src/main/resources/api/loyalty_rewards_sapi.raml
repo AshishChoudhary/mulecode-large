@@ -1,0 +1,55 @@
+#%RAML 1.0
+title: loyalty_rewards_sapi
+version: v1
+mediaType: application/json
+description: Manage bidder loyalty points. Synthetic KM testing contract.
+types:
+  Record:
+    type: object
+    properties:
+      bidder_id: integer
+      points_balance: string | number
+      updated_at?: datetime
+/loyalty-rewards:
+  get:
+    description: List records
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record[]
+  post:
+    description: Create record
+    body:
+      application/json:
+        type: Record
+    responses:
+      201:
+        description: Created
+/loyalty-rewards/{recordId}:
+  get:
+    description: Get record
+    responses:
+      200:
+        body:
+          application/json:
+            type: Record
+  patch:
+    description: Update record
+    body:
+      application/json:
+        type: Record
+    responses:
+      200:
+        description: Updated
+  delete:
+    description: Remove record
+    responses:
+      204:
+        description: Deleted
+/loyalty-rewards/{recordId}/redeem:
+  post:
+    description: Request redeem workflow action
+    responses:
+      202:
+        description: Action request recorded
